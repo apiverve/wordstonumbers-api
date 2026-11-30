@@ -28,7 +28,9 @@ paths:
           schema:
             type: string
           required: true
-          description: The words to convert to numbers
+          description: >-
+            The words to convert to numbers, e.g. two hundred forty-five, minus
+            seven, three point five or 2 million
           example: seven thousand six hundred and twenty
       responses:
         '200':
