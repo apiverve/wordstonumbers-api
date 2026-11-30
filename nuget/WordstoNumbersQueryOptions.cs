@@ -11,7 +11,7 @@ namespace APIVerve.API.WordstoNumbers
     public class WordstoNumbersQueryOptions
     {
         /// <summary>
-        /// The words to convert to numbers
+        /// The words to convert to numbers, e.g. two hundred forty-five, minus seven, three point five or 2 million
         /// </summary>
         [JsonProperty("words")]
         public string Words { get; set; }
