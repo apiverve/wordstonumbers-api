@@ -30,7 +30,8 @@ paths:
           required: true
           description: >-
             The words to convert to numbers, e.g. two hundred forty-five, minus
-            seven, three point five or 2 million
+            seven, three point five, 2 million, twelve dollars and fifty cents,
+            one and a half or nineteen eighty-four
           example: seven thousand six hundred and twenty
       responses:
         '200':
