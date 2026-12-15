@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/wordstonumbers?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [words] (required) - The words to convert to numbers, e.g. two hundred forty-five, minus seven, three point five or 2 million
+/// * [words] (required) - The words to convert to numbers, e.g. two hundred forty-five, minus seven, three point five, 2 million, twelve dollars and fifty cents, one and a half or nineteen eighty-four
 class WordstonumbersClient {
   final String apiKey;
   final String baseUrl;
